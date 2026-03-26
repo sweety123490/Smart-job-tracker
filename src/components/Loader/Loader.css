@@ -1,0 +1,25 @@
+.loader-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 16px;
+}
+
+.loader-fullpage {
+  min-height: 60vh;
+}
+
+.loader-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--border);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+}
+
+.loader-text {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
